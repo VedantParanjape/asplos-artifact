@@ -12,6 +12,7 @@
 #include "lib/Target/OpenFhePke/OpenFhePkeDebugEmitter.h"
 #include "lib/Target/OpenFhePke/OpenFhePkeDebugHeaderEmitter.h"
 #include "lib/Target/OpenFhePke/OpenFhePkeEmitter.h"
+#include "lib/Target/OpenFhePke/OpenFhePkeHarnessEmitter.h"
 #include "lib/Target/OpenFhePke/OpenFhePkeHeaderEmitter.h"
 #include "lib/Target/OpenFhePke/OpenFhePkePybindEmitter.h"
 #include "lib/Target/OpenFhePke/OpenFheUtils.h"
@@ -78,10 +79,19 @@ struct PybindOptions {
 };
 static llvm::ManagedStatic<PybindOptions> pybindOptions;
 
+struct HarnessOptions {
+  llvm::cl::opt<std::string> harnessHeaderInclude{
+      "harness-header-include",
+      llvm::cl::desc("The HEIR-generated kernel header to #include in the "
+                     "emitted google-benchmark harness")};
+};
+static llvm::ManagedStatic<HarnessOptions> harnessOptions;
+
 void registerTranslateOptions() {
   // Forces initialization of options.
   *options;
   *pybindOptions;
+  *harnessOptions;
 }
 
 // Common func to register dialects
@@ -153,6 +163,18 @@ void registerToOpenFhePkeDebugHeaderTranslation() {
       [](Operation* op, llvm::raw_ostream& output) {
         return translateToOpenFhePkeDebugHeaderEmitter(
             op, output, options->openfheImportType);
+      },
+      registerRelevantDialects);
+}
+
+void registerToOpenFhePkeHarnessTranslation() {
+  TranslateFromMLIRRegistration reg(
+      "emit-openfhe-pke-harness",
+      "Emit a google-benchmark harness (benchmark.cpp) driving the OpenFHE PKE "
+      "kernel emitted by --emit-openfhe-pke",
+      [](Operation* op, llvm::raw_ostream& output) {
+        return translateToOpenFhePkeHarness(op, output,
+                                            harnessOptions->harnessHeaderInclude);
       },
       registerRelevantDialects);
 }

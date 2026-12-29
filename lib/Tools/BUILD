@@ -132,6 +132,8 @@ cc_library(
         "@heir//lib/Transforms/BooleanVectorizer",
         "@heir//lib/Transforms/CompareToSignRewrite",
         "@heir//lib/Transforms/ConvertIfToSelect",
+        "@heir//lib/Transforms/CoyoteVectorizer",
+        "@heir//lib/Transforms/RecursiveCallVectorization",
         "@heir//lib/Transforms/ConvertSecretExtractToStaticExtract",
         "@heir//lib/Transforms/ConvertSecretForToStaticFor",
         "@heir//lib/Transforms/ConvertSecretInsertToStaticInsert",

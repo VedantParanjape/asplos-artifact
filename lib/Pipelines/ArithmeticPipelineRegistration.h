@@ -37,6 +37,19 @@ struct MlirToRLWEPipelineOptions : public LoopOptions {
           "If false, skip the arithmetization pipeline and try to directly "
           "lower to RLWE scheme (default to true)"),
       llvm::cl::init(true)};
+  // When arithmetization is skipped (e.g. the input was already vectorized /
+  // laid out by an external scheduler such as Biscotti's Coyote pass, which
+  // emits ciphertext-sized args that still carry tensor_ext.original_type), the
+  // client interface must still pack from the logical original type. This opts
+  // the non-arithmetization branch into layout assignment in AddClientInterface.
+  // Defaults false to preserve the prior non-arithmetization behavior.
+  PassOptions::Option<bool> enableLayoutAssignment{
+      *this, "enable-layout-assignment",
+      llvm::cl::desc(
+          "In the non-arithmetization branch, emit layout-assignment ops in the "
+          "client interface (pack from tensor_ext.original_type). Has no effect "
+          "when enable-arithmetization is true. Default false."),
+      llvm::cl::init(false)};
   PassOptions::Option<int> minSlotCount{
       *this, "min-slot-count",
       llvm::cl::desc("The minimum number of slots needed to pack cleartexts; "

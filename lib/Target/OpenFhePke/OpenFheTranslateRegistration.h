@@ -12,6 +12,8 @@ void registerToOpenFhePkeTranslation();
 
 void registerToOpenFhePkeHeaderTranslation();
 
+void registerToOpenFhePkeHarnessTranslation();
+
 void registerToOpenFhePkePybindTranslation();
 
 void registerToOpenFhePkeDebugHeaderTranslation();

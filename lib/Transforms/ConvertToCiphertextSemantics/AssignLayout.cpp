@@ -236,6 +236,85 @@ static FailureOr<Value> implementAssignLayoutPermutation(
   return result;
 }
 
+// Inverse of implementAssignLayoutPermutation: unpacks a ciphertext-semantic
+// tensor back into its data-semantic (logical) layout using the same
+// [srcCt, srcSlot, dstCt, dstSlot] permutation tuples. For an unpack layout the
+// source indices address the ciphertext input and the destination indices
+// address the (possibly rank-1) logical result. Upstream implementUnpackOp only
+// handled LayoutAttr / ArrayAttr relations; this restores symmetry with the
+// DenseIntElementsAttr permutation path that the pack side supports, which the
+// Biscotti/Coyote flow emits.
+static FailureOr<Value> implementUnpackPermutation(
+    Value input, DenseIntElementsAttr permutation, Type targetTypeTy,
+    ImplicitLocOpBuilder& builder,
+    const std::function<void(Operation*)>& createdOpCallback) {
+  auto inputType = dyn_cast<RankedTensorType>(input.getType());
+  if (!inputType)
+    return builder.emitError() << "Unpack permutation requires tensor input";
+  auto targetType = dyn_cast<RankedTensorType>(targetTypeTy);
+  if (!targetType)
+    return builder.emitError() << "Unpack permutation requires ranked result";
+  if (inputType.getRank() > 2 || targetType.getRank() > 2)
+    return builder.emitError()
+           << "Arbitrary permutation layout only supports up to 2D tensors";
+
+  auto zeroOp = arith::ConstantOp::create(builder, targetType,
+                                          builder.getZeroAttr(targetType));
+  createdOpCallback(zeroOp);
+  Value result = zeroOp.getResult();
+
+  int64_t srcCtBound = (inputType.getRank() == 2) ? inputType.getDimSize(0) : 1;
+  int64_t srcSlotBound = inputType.getDimSize(inputType.getRank() - 1);
+  int64_t dstCtBound =
+      (targetType.getRank() == 2) ? targetType.getDimSize(0) : 1;
+  int64_t dstSlotBound = targetType.getDimSize(targetType.getRank() - 1);
+
+  for (auto it = permutation.value_begin<APInt>();
+       it != permutation.value_end<APInt>();) {
+    int64_t srcCt = (*it++).getSExtValue();
+    int64_t srcSlot = (*it++).getSExtValue();
+    int64_t dstCt = (*it++).getSExtValue();
+    int64_t dstSlot = (*it++).getSExtValue();
+
+    if (srcCt >= srcCtBound || srcSlot >= srcSlotBound || dstCt >= dstCtBound ||
+        dstSlot >= dstSlotBound) {
+      return builder.emitError()
+             << "Permutation index out of bounds (unpack): src_ct=" << srcCt
+             << ", src_slot=" << srcSlot << " (input bounds: ct < " << srcCtBound
+             << ", slot < " << srcSlotBound << "); dst_ct=" << dstCt
+             << ", dst_slot=" << dstSlot << " (target bounds: ct < " << dstCtBound
+             << ", slot < " << dstSlotBound << ")";
+    }
+
+    SmallVector<Value> extractIndices;
+    if (inputType.getRank() == 2) {
+      auto srcCtIdxOp = arith::ConstantIndexOp::create(builder, srcCt);
+      createdOpCallback(srcCtIdxOp);
+      extractIndices.push_back(srcCtIdxOp.getResult());
+    }
+    auto srcSlotIdxOp = arith::ConstantIndexOp::create(builder, srcSlot);
+    createdOpCallback(srcSlotIdxOp);
+    extractIndices.push_back(srcSlotIdxOp.getResult());
+    auto extracted = tensor::ExtractOp::create(builder, input, extractIndices);
+    createdOpCallback(extracted);
+
+    SmallVector<Value> insertIndices;
+    if (targetType.getRank() == 2) {
+      auto dstCtIdxOp = arith::ConstantIndexOp::create(builder, dstCt);
+      createdOpCallback(dstCtIdxOp);
+      insertIndices.push_back(dstCtIdxOp.getResult());
+    }
+    auto dstSlotIdxOp = arith::ConstantIndexOp::create(builder, dstSlot);
+    createdOpCallback(dstSlotIdxOp);
+    insertIndices.push_back(dstSlotIdxOp.getResult());
+    auto insertOp = tensor::InsertOp::create(builder, extracted.getResult(),
+                                             result, insertIndices);
+    createdOpCallback(insertOp);
+    result = insertOp.getResult();
+  }
+  return result;
+}
+
 static FailureOr<Type> getIntermediateTargetType(
     Type elementType, LayoutAttr layout, ImplicitLocOpBuilder& builder) {
   presburger::IntegerRelation rel = layout.getIntegerRelation();
@@ -733,6 +812,12 @@ FailureOr<Value> implementUnpackOp(
       currentInput = res.value();
     }
     return currentInput;
+  }
+
+  if (auto elementAttr = dyn_cast<DenseIntElementsAttr>(op.getLayout())) {
+    return implementUnpackPermutation(op.getValue(), elementAttr,
+                                      op.getResult().getType(), builder,
+                                      createdOpCallback);
   }
 
   return builder.emitError()

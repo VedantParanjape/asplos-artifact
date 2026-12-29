@@ -47,6 +47,7 @@ void registerAllHEIRTranslations() {
   mlir::heir::openfhe::registerTranslateOptions();
   mlir::heir::openfhe::registerToOpenFhePkeTranslation();
   mlir::heir::openfhe::registerToOpenFhePkeHeaderTranslation();
+  mlir::heir::openfhe::registerToOpenFhePkeHarnessTranslation();
   mlir::heir::openfhe::registerToOpenFhePkePybindTranslation();
   mlir::heir::openfhe::registerToOpenFhePkeDebugHeaderTranslation();
   mlir::heir::openfhe::registerToOpenFhePkeDebugTranslation();

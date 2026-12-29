@@ -354,7 +354,8 @@ void mlirToRLWEPipeline(OpPassManager& pm,
     pm.addPass(createWrapGeneric());
     AddClientInterfaceOptions addClientInterfaceOptions;
     addClientInterfaceOptions.minSlotCount = options.minSlotCount;
-    addClientInterfaceOptions.enableLayoutAssignment = false;
+    addClientInterfaceOptions.enableLayoutAssignment =
+        options.enableLayoutAssignment;
     pm.addPass(createAddClientInterface(addClientInterfaceOptions));
   }
 

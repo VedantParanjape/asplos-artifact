@@ -1,0 +1,882 @@
+Reading circuit from /tmp/2/coyote_circuit.txt...
+Parsed 192 instructions
+Input groups: [{'arg0:0'}, {'arg1:0'}, {'arg2:0'}, {'arg3:0'}, {'arg4:0'}, {'arg5:0'}, {'arg6:0'}, {'arg7:0'}, {'arg8:0'}, {'arg9:0'}, {'arg10:0'}, {'arg11:0'}, {'arg12:0'}, {'arg13:0'}, {'arg14:0'}, {'arg15:0'}, {'arg16:0'}, {'arg17:0'}, {'arg18:0'}, {'arg19:0'}, {'arg20:0'}, {'arg21:0'}, {'arg22:0'}, {'arg23:0'}, {'arg24:0'}, {'arg25:0'}, {'arg26:0'}, {'arg27:0'}, {'arg28:0'}, {'arg29:0'}, {'arg30:0'}, {'arg31:0'}, {'arg32:0'}, {'arg33:0'}, {'arg34:0'}, {'arg35:0'}, {'arg36:0'}, {'arg37:0'}, {'arg38:0'}, {'arg39:0'}, {'arg40:0'}, {'arg41:0'}, {'arg42:0'}, {'arg43:0'}, {'arg44:0'}, {'arg45:0'}, {'arg46:0'}, {'arg47:0'}, {'arg48:0'}, {'arg49:0'}, {'arg50:0'}, {'arg51:0'}, {'arg52:0'}, {'arg53:0'}, {'arg54:0'}, {'arg55:0'}, {'arg56:0'}, {'arg57:0'}, {'arg58:0'}, {'arg59:0'}, {'arg60:0'}, {'arg61:0'}, {'arg62:0'}, {'arg63:0'}, {'arg64:0'}, {'arg65:0'}, {'arg66:0'}, {'arg67:0'}, {'arg68:0'}, {'arg69:0'}, {'arg70:0'}, {'arg71:0'}, {'arg72:0'}, {'arg73:0'}, {'arg74:0'}, {'arg75:0'}, {'arg76:0'}, {'arg77:0'}, {'arg78:0'}, {'arg79:0'}, {'arg80:0'}, {'arg81:0'}, {'arg82:0'}, {'arg83:0'}, {'arg84:0'}, {'arg85:0'}, {'arg86:0'}, {'arg87:0'}, {'arg88:0'}, {'arg89:0'}, {'arg90:0'}, {'arg91:0'}, {'arg92:0'}, {'arg93:0'}, {'arg94:0'}, {'arg95:0'}, {'arg96:0'}, {'arg97:0'}, {'arg98:0'}, {'arg99:0'}, {'arg100:0'}, {'arg101:0'}, {'arg102:0'}, {'arg103:0'}, {'arg104:0'}, {'arg105:0'}, {'arg106:0'}, {'arg107:0'}, {'arg108:0'}, {'arg109:0'}, {'arg110:0'}, {'arg111:0'}, {'arg112:0'}, {'arg113:0'}, {'arg114:0'}, {'arg115:0'}, {'arg116:0'}, {'arg117:0'}, {'arg118:0'}, {'arg119:0'}, {'arg120:0'}, {'arg121:0'}, {'arg122:0'}, {'arg123:0'}, {'arg124:0'}, {'arg125:0'}, {'arg126:0'}, {'arg127:0'}]
+Force lanes: {'arg0:0': 448, 'arg1:0': 192, 'arg2:0': 464, 'arg3:0': 216, 'arg4:0': 72, 'arg5:0': 128, 'arg6:0': 80, 'arg7:0': 144, 'arg8:0': 488, 'arg9:0': 224, 'arg10:0': 496, 'arg11:0': 248, 'arg12:0': 96, 'arg13:0': 160, 'arg14:0': 120, 'arg15:0': 176, 'arg16:0': 449, 'arg17:0': 193, 'arg18:0': 465, 'arg19:0': 217, 'arg20:0': 73, 'arg21:0': 129, 'arg22:0': 81, 'arg23:0': 145, 'arg24:0': 489, 'arg25:0': 225, 'arg26:0': 497, 'arg27:0': 249, 'arg28:0': 97, 'arg29:0': 161, 'arg30:0': 121, 'arg31:0': 177, 'arg32:0': 450, 'arg33:0': 194, 'arg34:0': 466, 'arg35:0': 218, 'arg36:0': 74, 'arg37:0': 130, 'arg38:0': 82, 'arg39:0': 146, 'arg40:0': 490, 'arg41:0': 226, 'arg42:0': 498, 'arg43:0': 250, 'arg44:0': 98, 'arg45:0': 162, 'arg46:0': 122, 'arg47:0': 178, 'arg48:0': 451, 'arg49:0': 195, 'arg50:0': 467, 'arg51:0': 219, 'arg52:0': 75, 'arg53:0': 131, 'arg54:0': 83, 'arg55:0': 147, 'arg56:0': 491, 'arg57:0': 227, 'arg58:0': 499, 'arg59:0': 251, 'arg60:0': 99, 'arg61:0': 163, 'arg62:0': 123, 'arg63:0': 179, 'arg64:0': 452, 'arg65:0': 196, 'arg66:0': 468, 'arg67:0': 220, 'arg68:0': 76, 'arg69:0': 132, 'arg70:0': 84, 'arg71:0': 148, 'arg72:0': 492, 'arg73:0': 228, 'arg74:0': 500, 'arg75:0': 252, 'arg76:0': 100, 'arg77:0': 164, 'arg78:0': 124, 'arg79:0': 180, 'arg80:0': 453, 'arg81:0': 197, 'arg82:0': 469, 'arg83:0': 221, 'arg84:0': 77, 'arg85:0': 133, 'arg86:0': 85, 'arg87:0': 149, 'arg88:0': 493, 'arg89:0': 229, 'arg90:0': 501, 'arg91:0': 253, 'arg92:0': 101, 'arg93:0': 165, 'arg94:0': 125, 'arg95:0': 181, 'arg96:0': 454, 'arg97:0': 198, 'arg98:0': 470, 'arg99:0': 222, 'arg100:0': 78, 'arg101:0': 134, 'arg102:0': 86, 'arg103:0': 150, 'arg104:0': 494, 'arg105:0': 230, 'arg106:0': 502, 'arg107:0': 254, 'arg108:0': 102, 'arg109:0': 166, 'arg110:0': 126, 'arg111:0': 182, 'arg112:0': 455, 'arg113:0': 199, 'arg114:0': 471, 'arg115:0': 223, 'arg116:0': 79, 'arg117:0': 135, 'arg118:0': 87, 'arg119:0': 151, 'arg120:0': 495, 'arg121:0': 231, 'arg122:0': 503, 'arg123:0': 255, 'arg124:0': 103, 'arg125:0': 167, 'arg126:0': 127, 'arg127:0': 183}
+Min warp size: 1024
+  %0 = arg0:0 ~ arg0:0
+  %1 = arg1:0 ~ arg1:0
+  %2 = arg2:0 ~ arg2:0
+  %3 = arg3:0 ~ arg3:0
+  %4 = arg4:0 ~ arg4:0
+  %5 = arg5:0 ~ arg5:0
+  %6 = arg6:0 ~ arg6:0
+  %7 = arg7:0 ~ arg7:0
+  %8 = arg8:0 ~ arg8:0
+  %9 = arg9:0 ~ arg9:0
+  %10 = arg10:0 ~ arg10:0
+  %11 = arg11:0 ~ arg11:0
+  %12 = arg12:0 ~ arg12:0
+  %13 = arg13:0 ~ arg13:0
+  %14 = arg14:0 ~ arg14:0
+  %15 = arg15:0 ~ arg15:0
+  %16 = arg16:0 ~ arg16:0
+  %17 = arg17:0 ~ arg17:0
+  %18 = arg18:0 ~ arg18:0
+  %19 = arg19:0 ~ arg19:0
+  %20 = arg20:0 ~ arg20:0
+  %21 = arg21:0 ~ arg21:0
+  %22 = arg22:0 ~ arg22:0
+  %23 = arg23:0 ~ arg23:0
+  %24 = arg24:0 ~ arg24:0
+  %25 = arg25:0 ~ arg25:0
+  %26 = arg26:0 ~ arg26:0
+  %27 = arg27:0 ~ arg27:0
+  %28 = arg28:0 ~ arg28:0
+  %29 = arg29:0 ~ arg29:0
+  %30 = arg30:0 ~ arg30:0
+  %31 = arg31:0 ~ arg31:0
+  %32 = arg32:0 ~ arg32:0
+  %33 = arg33:0 ~ arg33:0
+  %34 = arg34:0 ~ arg34:0
+  %35 = arg35:0 ~ arg35:0
+  %36 = arg36:0 ~ arg36:0
+  %37 = arg37:0 ~ arg37:0
+  %38 = arg38:0 ~ arg38:0
+  %39 = arg39:0 ~ arg39:0
+  %40 = arg40:0 ~ arg40:0
+  %41 = arg41:0 ~ arg41:0
+  %42 = arg42:0 ~ arg42:0
+  %43 = arg43:0 ~ arg43:0
+  %44 = arg44:0 ~ arg44:0
+  %45 = arg45:0 ~ arg45:0
+  %46 = arg46:0 ~ arg46:0
+  %47 = arg47:0 ~ arg47:0
+  %48 = arg48:0 ~ arg48:0
+  %49 = arg49:0 ~ arg49:0
+  %50 = arg50:0 ~ arg50:0
+  %51 = arg51:0 ~ arg51:0
+  %52 = arg52:0 ~ arg52:0
+  %53 = arg53:0 ~ arg53:0
+  %54 = arg54:0 ~ arg54:0
+  %55 = arg55:0 ~ arg55:0
+  %56 = arg56:0 ~ arg56:0
+  %57 = arg57:0 ~ arg57:0
+  %58 = arg58:0 ~ arg58:0
+  %59 = arg59:0 ~ arg59:0
+  %60 = arg60:0 ~ arg60:0
+  %61 = arg61:0 ~ arg61:0
+  %62 = arg62:0 ~ arg62:0
+  %63 = arg63:0 ~ arg63:0
+  %64 = arg64:0 ~ arg64:0
+  %65 = arg65:0 ~ arg65:0
+  %66 = arg66:0 ~ arg66:0
+  %67 = arg67:0 ~ arg67:0
+  %68 = arg68:0 ~ arg68:0
+  %69 = arg69:0 ~ arg69:0
+  %70 = arg70:0 ~ arg70:0
+  %71 = arg71:0 ~ arg71:0
+  %72 = arg72:0 ~ arg72:0
+  %73 = arg73:0 ~ arg73:0
+  %74 = arg74:0 ~ arg74:0
+  %75 = arg75:0 ~ arg75:0
+  %76 = arg76:0 ~ arg76:0
+  %77 = arg77:0 ~ arg77:0
+  %78 = arg78:0 ~ arg78:0
+  %79 = arg79:0 ~ arg79:0
+  %80 = arg80:0 ~ arg80:0
+  %81 = arg81:0 ~ arg81:0
+  %82 = arg82:0 ~ arg82:0
+  %83 = arg83:0 ~ arg83:0
+  %84 = arg84:0 ~ arg84:0
+  %85 = arg85:0 ~ arg85:0
+  %86 = arg86:0 ~ arg86:0
+  %87 = arg87:0 ~ arg87:0
+  %88 = arg88:0 ~ arg88:0
+  %89 = arg89:0 ~ arg89:0
+  %90 = arg90:0 ~ arg90:0
+  %91 = arg91:0 ~ arg91:0
+  %92 = arg92:0 ~ arg92:0
+  %93 = arg93:0 ~ arg93:0
+  %94 = arg94:0 ~ arg94:0
+  %95 = arg95:0 ~ arg95:0
+  %96 = arg96:0 ~ arg96:0
+  %97 = arg97:0 ~ arg97:0
+  %98 = arg98:0 ~ arg98:0
+  %99 = arg99:0 ~ arg99:0
+  %100 = arg100:0 ~ arg100:0
+  %101 = arg101:0 ~ arg101:0
+  %102 = arg102:0 ~ arg102:0
+  %103 = arg103:0 ~ arg103:0
+  %104 = arg104:0 ~ arg104:0
+  %105 = arg105:0 ~ arg105:0
+  %106 = arg106:0 ~ arg106:0
+  %107 = arg107:0 ~ arg107:0
+  %108 = arg108:0 ~ arg108:0
+  %109 = arg109:0 ~ arg109:0
+  %110 = arg110:0 ~ arg110:0
+  %111 = arg111:0 ~ arg111:0
+  %112 = arg112:0 ~ arg112:0
+  %113 = arg113:0 ~ arg113:0
+  %114 = arg114:0 ~ arg114:0
+  %115 = arg115:0 ~ arg115:0
+  %116 = arg116:0 ~ arg116:0
+  %117 = arg117:0 ~ arg117:0
+  %118 = arg118:0 ~ arg118:0
+  %119 = arg119:0 ~ arg119:0
+  %120 = arg120:0 ~ arg120:0
+  %121 = arg121:0 ~ arg121:0
+  %122 = arg122:0 ~ arg122:0
+  %123 = arg123:0 ~ arg123:0
+  %124 = arg124:0 ~ arg124:0
+  %125 = arg125:0 ~ arg125:0
+  %126 = arg126:0 ~ arg126:0
+  %127 = arg127:0 ~ arg127:0
+  %128 = %0 + %16
+  %129 = %1 + %17
+  %130 = %2 + %18
+  %131 = %3 + %19
+  %132 = %4 + %20
+  %133 = %5 + %21
+  %134 = %6 + %22
+  %135 = %7 + %23
+  %136 = %8 + %24
+  %137 = %9 + %25
+  %138 = %10 + %26
+  %139 = %11 + %27
+  %140 = %12 + %28
+  %141 = %13 + %29
+  %142 = %14 + %30
+  %143 = %15 + %31
+  %144 = %32 + %48
+  %145 = %33 + %49
+  %146 = %34 + %50
+  %147 = %35 + %51
+  %148 = %36 + %52
+  %149 = %37 + %53
+  %150 = %38 + %54
+  %151 = %39 + %55
+  %152 = %40 + %56
+  %153 = %41 + %57
+  %154 = %42 + %58
+  %155 = %43 + %59
+  %156 = %44 + %60
+  %157 = %45 + %61
+  %158 = %46 + %62
+  %159 = %47 + %63
+  %160 = %64 + %80
+  %161 = %65 + %81
+  %162 = %66 + %82
+  %163 = %67 + %83
+  %164 = %68 + %84
+  %165 = %69 + %85
+  %166 = %70 + %86
+  %167 = %71 + %87
+  %168 = %72 + %88
+  %169 = %73 + %89
+  %170 = %74 + %90
+  %171 = %75 + %91
+  %172 = %76 + %92
+  %173 = %77 + %93
+  %174 = %78 + %94
+  %175 = %79 + %95
+  %176 = %96 + %112
+  %177 = %97 + %113
+  %178 = %98 + %114
+  %179 = %99 + %115
+  %180 = %100 + %116
+  %181 = %101 + %117
+  %182 = %102 + %118
+  %183 = %103 + %119
+  %184 = %104 + %120
+  %185 = %105 + %121
+  %186 = %106 + %122
+  %187 = %107 + %123
+  %188 = %108 + %124
+  %189 = %109 + %125
+  %190 = %110 + %126
+  %191 = %111 + %127
+[]
+210
+  [pop 0] cost=66.1 (rot=66.0 ht=0.1), queue=0
+    SA=4512ms, pop_total=4518ms
+  [pop 1] cost=66.1 (rot=66.0 ht=0.1), queue=1
+    SA=4572ms, pop_total=4576ms
+  [pop 2] cost=66.1 (rot=66.0 ht=0.1), queue=2
+    SA=4516ms, pop_total=4520ms
+  [pop 3] cost=66.1 (rot=66.0 ht=0.1), queue=3
+    SA=4540ms, pop_total=4544ms
+  [pop 4] cost=66.1 (rot=66.0 ht=0.1), queue=4
+    SA=4578ms, pop_total=4583ms
+  [pop 5] cost=66.1 (rot=66.0 ht=0.1), queue=5
+    SA=4591ms, pop_total=4595ms
+  [pop 6] cost=66.1 (rot=66.0 ht=0.1), queue=6
+    SA=4617ms, pop_total=4621ms
+  [pop 7] cost=66.1 (rot=66.0 ht=0.1), queue=7
+    SA=4498ms, pop_total=4503ms
+  [pop 8] cost=66.1 (rot=66.0 ht=0.1), queue=8
+    SA=4516ms, pop_total=4521ms
+  [pop 9] cost=66.1 (rot=66.0 ht=0.1), queue=9
+    SA=4488ms, pop_total=4493ms
+  [pop 10] cost=66.1 (rot=66.0 ht=0.1), queue=10
+    SA=4486ms, pop_total=4491ms
+  [pop 11] cost=66.1 (rot=66.0 ht=0.1), queue=11
+    SA=4469ms, pop_total=4473ms
+  [pop 12] cost=66.1 (rot=66.0 ht=0.1), queue=12
+    SA=4543ms, pop_total=4547ms
+  [pop 13] cost=66.1 (rot=66.0 ht=0.1), queue=13
+    SA=4485ms, pop_total=4489ms
+  [pop 14] cost=66.1 (rot=66.0 ht=0.1), queue=14
+    SA=4526ms, pop_total=4530ms
+  [pop 15] cost=66.1 (rot=66.0 ht=0.1), queue=15
+    SA=4502ms, pop_total=4507ms
+  [pop 16] cost=66.1 (rot=66.0 ht=0.1), queue=16
+    SA=4485ms, pop_total=4490ms
+  [pop 17] cost=66.1 (rot=66.0 ht=0.1), queue=17
+    SA=4549ms, pop_total=4554ms
+  [pop 18] cost=66.1 (rot=66.0 ht=0.1), queue=18
+    SA=4504ms, pop_total=4508ms
+  [pop 19] cost=66.1 (rot=66.0 ht=0.1), queue=19
+    SA=4450ms, pop_total=4454ms
+  [pop 20] cost=66.1 (rot=66.0 ht=0.1), queue=20
+    SA=4515ms, pop_total=4520ms
+  [pop 21] cost=66.1 (rot=66.0 ht=0.1), queue=21
+    SA=4467ms, pop_total=4472ms
+  [pop 22] cost=66.1 (rot=66.0 ht=0.1), queue=22
+    SA=4521ms, pop_total=4526ms
+  [pop 23] cost=66.1 (rot=66.0 ht=0.1), queue=23
+    SA=4488ms, pop_total=4492ms
+  [pop 24] cost=66.1 (rot=66.0 ht=0.1), queue=24
+    SA=4486ms, pop_total=4491ms
+  [pop 25] cost=65.2 (rot=65.0 ht=0.2), queue=25
+    SA=4479ms, pop_total=4485ms
+  [pop 26] cost=65.2 (rot=65.0 ht=0.2), queue=26
+    SA=4545ms, pop_total=4550ms
+  [pop 27] cost=65.2 (rot=65.0 ht=0.2), queue=27
+    SA=4515ms, pop_total=4535ms
+  [pop 28] cost=65.2 (rot=65.0 ht=0.2), queue=28
+    SA=4553ms, pop_total=4557ms
+  [pop 29] cost=65.2 (rot=65.0 ht=0.2), queue=29
+    SA=4572ms, pop_total=4577ms
+  [pop 30] cost=65.2 (rot=65.0 ht=0.2), queue=30
+    SA=4554ms, pop_total=4559ms
+  [pop 31] cost=65.2 (rot=65.0 ht=0.2), queue=31
+    SA=4556ms, pop_total=4560ms
+  [pop 32] cost=65.2 (rot=65.0 ht=0.2), queue=32
+    SA=4519ms, pop_total=4524ms
+  [pop 33] cost=65.2 (rot=65.0 ht=0.2), queue=33
+    SA=4540ms, pop_total=4544ms
+  [pop 34] cost=65.2 (rot=65.0 ht=0.2), queue=34
+    SA=4550ms, pop_total=4555ms
+  [pop 35] cost=65.2 (rot=65.0 ht=0.2), queue=35
+    SA=4549ms, pop_total=4553ms
+  [pop 36] cost=65.2 (rot=65.0 ht=0.2), queue=36
+    SA=4553ms, pop_total=4557ms
+  [pop 37] cost=65.2 (rot=65.0 ht=0.2), queue=37
+    SA=4517ms, pop_total=4522ms
+  [pop 38] cost=65.2 (rot=65.0 ht=0.2), queue=38
+    SA=4533ms, pop_total=4537ms
+  [pop 39] cost=65.2 (rot=65.0 ht=0.2), queue=39
+    SA=4516ms, pop_total=4521ms
+  [pop 40] cost=65.2 (rot=65.0 ht=0.2), queue=40
+    SA=4551ms, pop_total=4556ms
+  [pop 41] cost=65.2 (rot=65.0 ht=0.2), queue=41
+    SA=4505ms, pop_total=4509ms
+  [pop 42] cost=65.2 (rot=65.0 ht=0.2), queue=42
+    SA=4468ms, pop_total=4472ms
+  [pop 43] cost=65.2 (rot=65.0 ht=0.2), queue=43
+    SA=4483ms, pop_total=4488ms
+  [pop 44] cost=65.2 (rot=65.0 ht=0.2), queue=44
+    SA=4486ms, pop_total=4491ms
+  [pop 45] cost=65.2 (rot=65.0 ht=0.2), queue=45
+    SA=4507ms, pop_total=4512ms
+  [pop 46] cost=65.2 (rot=65.0 ht=0.2), queue=46
+    SA=4506ms, pop_total=4528ms
+  [pop 47] cost=65.2 (rot=65.0 ht=0.2), queue=47
+    SA=4526ms, pop_total=4531ms
+  [pop 48] cost=65.2 (rot=65.0 ht=0.2), queue=48
+    SA=4533ms, pop_total=4538ms
+  [pop 49] cost=65.2 (rot=65.0 ht=0.2), queue=49
+    SA=4552ms, pop_total=4556ms
+  [pop 50] cost=65.2 (rot=65.0 ht=0.2), queue=50
+    SA=4551ms, pop_total=4555ms
+  [pop 51] cost=65.2 (rot=65.0 ht=0.2), queue=51
+    SA=4494ms, pop_total=4499ms
+  [pop 52] cost=65.2 (rot=65.0 ht=0.2), queue=52
+    SA=4501ms, pop_total=4506ms
+  [pop 53] cost=65.2 (rot=65.0 ht=0.2), queue=53
+    SA=4500ms, pop_total=4504ms
+  [pop 54] cost=65.2 (rot=65.0 ht=0.2), queue=54
+    SA=4547ms, pop_total=4551ms
+  [pop 55] cost=65.2 (rot=65.0 ht=0.2), queue=55
+    SA=4444ms, pop_total=4449ms
+  [pop 56] cost=65.2 (rot=65.0 ht=0.2), queue=56
+    SA=4581ms, pop_total=4586ms
+  [pop 57] cost=65.2 (rot=65.0 ht=0.2), queue=57
+    SA=4525ms, pop_total=4529ms
+  [pop 58] cost=65.2 (rot=65.0 ht=0.2), queue=58
+    SA=4579ms, pop_total=4584ms
+  [pop 59] cost=65.2 (rot=65.0 ht=0.2), queue=59
+    SA=4576ms, pop_total=4580ms
+  [pop 60] cost=65.2 (rot=65.0 ht=0.2), queue=60
+    SA=4567ms, pop_total=4571ms
+  [pop 61] cost=65.2 (rot=65.0 ht=0.2), queue=61
+    SA=4572ms, pop_total=4576ms
+  [pop 62] cost=65.2 (rot=65.0 ht=0.2), queue=62
+    SA=4547ms, pop_total=4551ms
+  [pop 63] cost=65.2 (rot=65.0 ht=0.2), queue=63
+    SA=4499ms, pop_total=4504ms
+  [pop 64] cost=65.2 (rot=65.0 ht=0.2), queue=64
+    SA=4555ms, pop_total=4560ms
+  [pop 65] cost=65.2 (rot=65.0 ht=0.2), queue=65
+    SA=4580ms, pop_total=4605ms
+  [pop 66] cost=65.2 (rot=65.0 ht=0.2), queue=66
+    SA=4511ms, pop_total=4515ms
+  [pop 67] cost=65.2 (rot=65.0 ht=0.2), queue=67
+    SA=4519ms, pop_total=4523ms
+  [pop 68] cost=65.2 (rot=65.0 ht=0.2), queue=68
+    SA=4550ms, pop_total=4555ms
+  [pop 69] cost=65.2 (rot=65.0 ht=0.2), queue=69
+    SA=4532ms, pop_total=4536ms
+  [pop 70] cost=65.2 (rot=65.0 ht=0.2), queue=70
+    SA=4502ms, pop_total=4506ms
+  [pop 71] cost=65.2 (rot=65.0 ht=0.2), queue=71
+    SA=4496ms, pop_total=4500ms
+  [pop 72] cost=65.2 (rot=65.0 ht=0.2), queue=72
+    SA=4508ms, pop_total=4512ms
+  [pop 73] cost=65.2 (rot=65.0 ht=0.2), queue=73
+    SA=4523ms, pop_total=4527ms
+  [pop 74] cost=65.2 (rot=65.0 ht=0.2), queue=74
+    SA=4505ms, pop_total=4509ms
+  [pop 75] cost=65.2 (rot=65.0 ht=0.2), queue=75
+    SA=4497ms, pop_total=4502ms
+  [pop 76] cost=65.2 (rot=65.0 ht=0.2), queue=76
+    SA=4500ms, pop_total=4504ms
+  [pop 77] cost=65.2 (rot=65.0 ht=0.2), queue=77
+    SA=4516ms, pop_total=4520ms
+  [pop 78] cost=65.2 (rot=65.0 ht=0.2), queue=78
+    SA=4574ms, pop_total=4578ms
+  [pop 79] cost=65.2 (rot=65.0 ht=0.2), queue=79
+    SA=4479ms, pop_total=4483ms
+  [pop 80] cost=65.2 (rot=65.0 ht=0.2), queue=80
+    SA=4531ms, pop_total=4536ms
+  [pop 81] cost=65.2 (rot=65.0 ht=0.2), queue=81
+    SA=4604ms, pop_total=4609ms
+  [pop 82] cost=65.2 (rot=65.0 ht=0.2), queue=82
+    SA=4502ms, pop_total=4507ms
+  [pop 83] cost=65.2 (rot=65.0 ht=0.2), queue=83
+    SA=4505ms, pop_total=4510ms
+  [pop 84] cost=65.2 (rot=65.0 ht=0.2), queue=84
+    SA=4572ms, pop_total=4576ms
+  [pop 85] cost=65.2 (rot=65.0 ht=0.2), queue=85
+    SA=4544ms, pop_total=4549ms
+  [pop 86] cost=65.2 (rot=65.0 ht=0.2), queue=86
+    SA=4544ms, pop_total=4548ms
+  [pop 87] cost=65.2 (rot=65.0 ht=0.2), queue=87
+    SA=4486ms, pop_total=4491ms
+  [pop 88] cost=65.2 (rot=65.0 ht=0.2), queue=88
+    SA=4550ms, pop_total=4555ms
+  [pop 89] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=88
+    SA=4570ms, pop_total=4575ms
+  [pop 90] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=89
+    SA=4573ms, pop_total=4578ms
+  [pop 91] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=90
+    SA=4502ms, pop_total=4507ms
+  [pop 92] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=91
+    SA=4539ms, pop_total=4544ms
+  [pop 93] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=92
+    SA=4551ms, pop_total=4556ms
+  [pop 94] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=93
+    SA=4547ms, pop_total=4552ms
+  [pop 95] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=94
+    SA=4544ms, pop_total=4548ms
+  [pop 96] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=95
+    SA=4587ms, pop_total=4592ms
+  [pop 97] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=96
+    SA=4513ms, pop_total=4518ms
+  [pop 98] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=97
+    SA=4455ms, pop_total=4460ms
+  [pop 99] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=98
+    SA=4523ms, pop_total=4528ms
+  [pop 100] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=99
+    SA=4535ms, pop_total=4540ms
+  [pop 101] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=100
+    SA=4531ms, pop_total=4535ms
+  [pop 102] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=101
+    SA=4545ms, pop_total=4550ms
+  [pop 103] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=102
+    SA=4500ms, pop_total=4505ms
+  [pop 104] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=103
+    SA=4580ms, pop_total=4584ms
+  [pop 105] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=104
+    SA=4548ms, pop_total=4552ms
+  [pop 106] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=105
+    SA=4565ms, pop_total=4569ms
+  [pop 107] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=106
+    SA=4481ms, pop_total=4486ms
+  [pop 108] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=107
+    SA=4512ms, pop_total=4516ms
+  [pop 109] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=108
+    SA=4487ms, pop_total=4492ms
+  [pop 110] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=109
+    SA=4535ms, pop_total=4540ms
+  [pop 111] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=110
+    SA=4533ms, pop_total=4538ms
+  [pop 112] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=111
+    SA=4514ms, pop_total=4518ms
+  [pop 113] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=112
+    SA=4552ms, pop_total=4557ms
+  [pop 114] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=113
+    SA=4530ms, pop_total=4534ms
+  [pop 115] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=114
+    SA=4486ms, pop_total=4490ms
+  [pop 116] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=115
+    SA=4444ms, pop_total=4449ms
+  [pop 117] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=116
+    SA=4477ms, pop_total=4481ms
+  [pop 118] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=117
+    SA=4498ms, pop_total=4502ms
+  [pop 119] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=118
+    SA=4483ms, pop_total=4488ms
+  [pop 120] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=119
+    SA=4521ms, pop_total=4525ms
+  [pop 121] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=120
+    SA=4520ms, pop_total=4525ms
+  [pop 122] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=121
+    SA=4488ms, pop_total=4492ms
+  [pop 123] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=122
+    SA=4497ms, pop_total=4501ms
+  [pop 124] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=123
+    SA=4506ms, pop_total=4510ms
+  [pop 125] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=124
+    SA=4484ms, pop_total=4489ms
+  [pop 126] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=125
+    SA=4486ms, pop_total=4490ms
+  [pop 127] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=126
+    SA=4528ms, pop_total=4533ms
+  [pop 128] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=127
+    SA=4543ms, pop_total=4547ms
+  [pop 129] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=128
+    SA=4525ms, pop_total=4530ms
+  [pop 130] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=129
+    SA=4550ms, pop_total=4555ms
+  [pop 131] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=130
+    SA=4492ms, pop_total=4496ms
+  [pop 132] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=131
+    SA=4479ms, pop_total=4484ms
+  [pop 133] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=132
+    SA=4492ms, pop_total=4497ms
+  [pop 134] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=133
+    SA=4501ms, pop_total=4505ms
+  [pop 135] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=134
+    SA=4460ms, pop_total=4465ms
+  [pop 136] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=135
+    SA=4496ms, pop_total=4502ms
+  [pop 137] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=136
+    SA=4538ms, pop_total=4542ms
+  [pop 138] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=137
+    SA=4468ms, pop_total=4473ms
+  [pop 139] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=138
+    SA=4450ms, pop_total=4454ms
+  [pop 140] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=139
+    SA=4519ms, pop_total=4524ms
+  [pop 141] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=140
+    SA=4510ms, pop_total=4514ms
+  [pop 142] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=141
+    SA=4481ms, pop_total=4486ms
+  [pop 143] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=142
+    SA=4470ms, pop_total=4475ms
+  [pop 144] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=143
+    SA=4499ms, pop_total=4504ms
+  [pop 145] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=144
+    SA=4496ms, pop_total=4501ms
+  [pop 146] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=145
+    SA=4532ms, pop_total=4536ms
+  [pop 147] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=146
+    SA=4519ms, pop_total=4524ms
+  [pop 148] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=147
+    SA=4542ms, pop_total=4547ms
+  [pop 149] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=148
+    SA=4527ms, pop_total=4532ms
+  [pop 150] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=149
+    SA=4531ms, pop_total=4536ms
+  [pop 151] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=150
+    SA=4493ms, pop_total=4497ms
+  [pop 152] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=151
+    SA=4507ms, pop_total=4512ms
+  [pop 153] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=152
+    SA=4508ms, pop_total=4512ms
+  [pop 154] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=153
+    SA=4497ms, pop_total=4502ms
+  [pop 155] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=154
+    SA=4487ms, pop_total=4492ms
+  [pop 156] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=155
+    SA=4568ms, pop_total=4573ms
+  [pop 157] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=156
+    SA=4479ms, pop_total=4484ms
+  [pop 158] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=157
+    SA=4550ms, pop_total=4554ms
+  [pop 159] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=158
+    SA=4495ms, pop_total=4499ms
+  [pop 160] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=159
+    SA=4521ms, pop_total=4525ms
+  [pop 161] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=160
+    SA=4479ms, pop_total=4521ms
+  [pop 162] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=161
+    SA=4498ms, pop_total=4502ms
+  [pop 163] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=162
+    SA=4473ms, pop_total=4477ms
+  [pop 164] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=163
+    SA=4521ms, pop_total=4526ms
+  [pop 165] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=164
+    SA=4544ms, pop_total=4548ms
+  [pop 166] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=165
+    SA=4484ms, pop_total=4489ms
+  [pop 167] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=166
+    SA=4479ms, pop_total=4484ms
+  [pop 168] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=167
+    SA=4505ms, pop_total=4510ms
+  [pop 169] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=168
+    SA=4451ms, pop_total=4455ms
+  [pop 170] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=169
+    SA=4549ms, pop_total=4553ms
+  [pop 171] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=170
+    SA=4495ms, pop_total=4500ms
+  [pop 172] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=171
+    SA=4541ms, pop_total=4546ms
+  [pop 173] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=172
+    SA=4530ms, pop_total=4534ms
+  [pop 174] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=173
+    SA=4514ms, pop_total=4519ms
+  [pop 175] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=174
+    SA=4550ms, pop_total=4554ms
+  [pop 176] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=175
+    SA=4506ms, pop_total=4511ms
+  [pop 177] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=176
+    SA=4581ms, pop_total=4586ms
+  [pop 178] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=177
+    SA=4471ms, pop_total=4476ms
+  [pop 179] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=178
+    SA=4496ms, pop_total=4501ms
+  [pop 180] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=179
+    SA=4582ms, pop_total=4587ms
+  [pop 181] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=180
+    SA=4546ms, pop_total=4550ms
+  [pop 182] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=181
+    SA=4524ms, pop_total=4528ms
+  [pop 183] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=182
+    SA=4586ms, pop_total=4591ms
+  [pop 184] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=183
+    SA=4532ms, pop_total=4536ms
+  [pop 185] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=184
+    SA=4480ms, pop_total=4484ms
+  [pop 186] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=185
+    SA=4571ms, pop_total=4575ms
+  [pop 187] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=186
+    SA=4529ms, pop_total=4533ms
+  [pop 188] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=187
+    SA=4494ms, pop_total=4498ms
+  [pop 189] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=188
+    SA=4550ms, pop_total=4554ms
+  [pop 190] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=189
+    SA=4528ms, pop_total=4533ms
+  [pop 191] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=190
+    SA=4527ms, pop_total=4532ms
+  [pop 192] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=191
+    SA=4531ms, pop_total=4536ms
+  [pop 193] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=192
+    SA=4556ms, pop_total=4560ms
+  [pop 194] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=193
+    SA=4498ms, pop_total=4503ms
+  [pop 195] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=194
+    SA=4540ms, pop_total=4544ms
+  [pop 196] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=195
+    SA=4550ms, pop_total=4554ms
+  [pop 197] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=196
+    SA=4540ms, pop_total=4545ms
+  [pop 198] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=197
+    SA=4508ms, pop_total=4513ms
+  [pop 199] cost=65.3 (rot=65.0 ht=0.30000000000000004), queue=198
+    SA=4544ms, pop_total=4549ms
+  Quotient search: 200 SA calls, 904118ms total SA time
+Stage (0,): 1 instrs, starts at program_length=0
+  fast_align returned: [0]
+Stage (1,): 1 instrs, starts at program_length=1
+  fast_align returned: [0]
+Stage (2,): 1 instrs, starts at program_length=2
+  fast_align returned: [0]
+Stage (3,): 1 instrs, starts at program_length=3
+  fast_align returned: [0]
+Stage (4,): 1 instrs, starts at program_length=4
+  fast_align returned: [0]
+Stage (5,): 1 instrs, starts at program_length=5
+  fast_align returned: [0]
+Stage (6,): 1 instrs, starts at program_length=6
+  fast_align returned: [0]
+Stage (7,): 1 instrs, starts at program_length=7
+  fast_align returned: [0]
+Stage (8,): 1 instrs, starts at program_length=8
+  fast_align returned: [0]
+Stage (9,): 1 instrs, starts at program_length=9
+  fast_align returned: [0]
+Stage (10,): 1 instrs, starts at program_length=10
+  fast_align returned: [0]
+Stage (11,): 1 instrs, starts at program_length=11
+  fast_align returned: [0]
+Stage (12,): 1 instrs, starts at program_length=12
+  fast_align returned: [0]
+Stage (13,): 1 instrs, starts at program_length=13
+  fast_align returned: [0]
+Stage (14,): 1 instrs, starts at program_length=14
+  fast_align returned: [0]
+Stage (15,): 1 instrs, starts at program_length=15
+  fast_align returned: [0]
+Stage (16,): 1 instrs, starts at program_length=16
+  fast_align returned: [0]
+Stage (17,): 1 instrs, starts at program_length=17
+  fast_align returned: [0]
+Stage (18,): 1 instrs, starts at program_length=18
+  fast_align returned: [0]
+Stage (19,): 1 instrs, starts at program_length=19
+  fast_align returned: [0]
+Stage (20,): 1 instrs, starts at program_length=20
+  fast_align returned: [0]
+Stage (21,): 1 instrs, starts at program_length=21
+  fast_align returned: [0]
+Stage (22,): 1 instrs, starts at program_length=22
+  fast_align returned: [0]
+Stage (23,): 1 instrs, starts at program_length=23
+  fast_align returned: [0]
+Stage (24,): 1 instrs, starts at program_length=24
+  fast_align returned: [0]
+Stage (25,): 1 instrs, starts at program_length=25
+  fast_align returned: [0]
+Stage (26,): 1 instrs, starts at program_length=26
+  fast_align returned: [0]
+Stage (27,): 1 instrs, starts at program_length=27
+  fast_align returned: [0]
+Stage (28,): 1 instrs, starts at program_length=28
+  fast_align returned: [0]
+Stage (29,): 1 instrs, starts at program_length=29
+  fast_align returned: [0]
+Stage (30,): 1 instrs, starts at program_length=30
+  fast_align returned: [0]
+Stage (31,): 1 instrs, starts at program_length=31
+  fast_align returned: [0]
+Stage (32,): 1 instrs, starts at program_length=32
+  fast_align returned: [0]
+Stage (33,): 1 instrs, starts at program_length=33
+  fast_align returned: [0]
+Stage (34,): 1 instrs, starts at program_length=34
+  fast_align returned: [0]
+Stage (35,): 1 instrs, starts at program_length=35
+  fast_align returned: [0]
+Stage (36,): 1 instrs, starts at program_length=36
+  fast_align returned: [0]
+Stage (37,): 1 instrs, starts at program_length=37
+  fast_align returned: [0]
+Stage (38,): 1 instrs, starts at program_length=38
+  fast_align returned: [0]
+Stage (39,): 1 instrs, starts at program_length=39
+  fast_align returned: [0]
+Stage (40,): 1 instrs, starts at program_length=40
+  fast_align returned: [0]
+Stage (41,): 1 instrs, starts at program_length=41
+  fast_align returned: [0]
+Stage (42,): 1 instrs, starts at program_length=42
+  fast_align returned: [0]
+Stage (43,): 1 instrs, starts at program_length=43
+  fast_align returned: [0]
+Stage (44,): 1 instrs, starts at program_length=44
+  fast_align returned: [0]
+Stage (45,): 1 instrs, starts at program_length=45
+  fast_align returned: [0]
+Stage (46,): 1 instrs, starts at program_length=46
+  fast_align returned: [0]
+Stage (47,): 1 instrs, starts at program_length=47
+  fast_align returned: [0]
+Stage (48,): 1 instrs, starts at program_length=48
+  fast_align returned: [0]
+Stage (49,): 1 instrs, starts at program_length=49
+  fast_align returned: [0]
+Stage (50,): 1 instrs, starts at program_length=50
+  fast_align returned: [0]
+Stage (51,): 1 instrs, starts at program_length=51
+  fast_align returned: [0]
+Stage (52,): 1 instrs, starts at program_length=52
+  fast_align returned: [0]
+Stage (53,): 1 instrs, starts at program_length=53
+  fast_align returned: [0]
+Stage (54,): 1 instrs, starts at program_length=54
+  fast_align returned: [0]
+Stage (55,): 1 instrs, starts at program_length=55
+  fast_align returned: [0]
+Stage (56,): 1 instrs, starts at program_length=56
+  fast_align returned: [0]
+Stage (57,): 1 instrs, starts at program_length=57
+  fast_align returned: [0]
+Stage (58,): 1 instrs, starts at program_length=58
+  fast_align returned: [0]
+Stage (59,): 1 instrs, starts at program_length=59
+  fast_align returned: [0]
+Stage (60,): 1 instrs, starts at program_length=60
+  fast_align returned: [0]
+Stage (61,): 1 instrs, starts at program_length=61
+  fast_align returned: [0]
+Stage (62,): 1 instrs, starts at program_length=62
+  fast_align returned: [0]
+Stage (63,): 1 instrs, starts at program_length=63
+  fast_align returned: [0]
+Stage (64,): 1 instrs, starts at program_length=64
+  fast_align returned: [0]
+Stage (65,): 1 instrs, starts at program_length=65
+  fast_align returned: [0]
+Stage (66,): 1 instrs, starts at program_length=66
+  fast_align returned: [0]
+Stage (67,): 1 instrs, starts at program_length=67
+  fast_align returned: [0]
+Stage (68,): 1 instrs, starts at program_length=68
+  fast_align returned: [0]
+Stage (69,): 1 instrs, starts at program_length=69
+  fast_align returned: [0]
+Stage (70,): 1 instrs, starts at program_length=70
+  fast_align returned: [0]
+Stage (71,): 1 instrs, starts at program_length=71
+  fast_align returned: [0]
+Stage (72,): 1 instrs, starts at program_length=72
+  fast_align returned: [0]
+Stage (73,): 1 instrs, starts at program_length=73
+  fast_align returned: [0]
+Stage (74,): 1 instrs, starts at program_length=74
+  fast_align returned: [0]
+Stage (75,): 1 instrs, starts at program_length=75
+  fast_align returned: [0]
+Stage (76,): 1 instrs, starts at program_length=76
+  fast_align returned: [0]
+Stage (77,): 1 instrs, starts at program_length=77
+  fast_align returned: [0]
+Stage (78,): 1 instrs, starts at program_length=78
+  fast_align returned: [0]
+Stage (79,): 1 instrs, starts at program_length=79
+  fast_align returned: [0]
+Stage (80,): 1 instrs, starts at program_length=80
+  fast_align returned: [0]
+Stage (81,): 1 instrs, starts at program_length=81
+  fast_align returned: [0]
+Stage (82,): 1 instrs, starts at program_length=82
+  fast_align returned: [0]
+Stage (83,): 1 instrs, starts at program_length=83
+  fast_align returned: [0]
+Stage (84,): 1 instrs, starts at program_length=84
+  fast_align returned: [0]
+Stage (85,): 1 instrs, starts at program_length=85
+  fast_align returned: [0]
+Stage (86,): 1 instrs, starts at program_length=86
+  fast_align returned: [0]
+Stage (87, 167): 2 instrs, starts at program_length=87
+  fast_align returned: [0, 1]
+Stage (88,): 1 instrs, starts at program_length=89
+  fast_align returned: [0]
+Stage (89,): 1 instrs, starts at program_length=90
+  fast_align returned: [0]
+Stage (90,): 1 instrs, starts at program_length=91
+  fast_align returned: [0]
+Stage (91,): 1 instrs, starts at program_length=92
+  fast_align returned: [0]
+Stage (92,): 1 instrs, starts at program_length=93
+  fast_align returned: [0]
+Stage (93,): 1 instrs, starts at program_length=94
+  fast_align returned: [0]
+Stage (94,): 1 instrs, starts at program_length=95
+  fast_align returned: [0]
+Stage (95,): 1 instrs, starts at program_length=96
+  fast_align returned: [0]
+Stage (96,): 1 instrs, starts at program_length=97
+  fast_align returned: [0]
+Stage (97,): 1 instrs, starts at program_length=98
+  fast_align returned: [0]
+Stage (98,): 1 instrs, starts at program_length=99
+  fast_align returned: [0]
+Stage (99,): 1 instrs, starts at program_length=100
+  fast_align returned: [0]
+Stage (100,): 1 instrs, starts at program_length=101
+  fast_align returned: [0]
+Stage (101,): 1 instrs, starts at program_length=102
+  fast_align returned: [0]
+Stage (102,): 1 instrs, starts at program_length=103
+  fast_align returned: [0]
+Stage (103,): 1 instrs, starts at program_length=104
+  fast_align returned: [0]
+Stage (104,): 1 instrs, starts at program_length=105
+  fast_align returned: [0]
+Stage (105,): 1 instrs, starts at program_length=106
+  fast_align returned: [0]
+Stage (106,): 1 instrs, starts at program_length=107
+  fast_align returned: [0]
+Stage (107,): 1 instrs, starts at program_length=108
+  fast_align returned: [0]
+Stage (108,): 1 instrs, starts at program_length=109
+  fast_align returned: [0]
+Stage (109,): 1 instrs, starts at program_length=110
+  fast_align returned: [0]
+Stage (110,): 1 instrs, starts at program_length=111
+  fast_align returned: [0]
+Stage (111,): 1 instrs, starts at program_length=112
+  fast_align returned: [0]
+Stage (112,): 1 instrs, starts at program_length=113
+  fast_align returned: [0]
+Stage (113,): 1 instrs, starts at program_length=114
+  fast_align returned: [0]
+Stage (114,): 1 instrs, starts at program_length=115
+  fast_align returned: [0]
+Stage (115,): 1 instrs, starts at program_length=116
+  fast_align returned: [0]
+Stage (116,): 1 instrs, starts at program_length=117
+  fast_align returned: [0]
+Stage (117,): 1 instrs, starts at program_length=118
+  fast_align returned: [0]
+Stage (118,): 1 instrs, starts at program_length=119
+  fast_align returned: [0]
+Stage (119,): 1 instrs, starts at program_length=120
+  fast_align returned: [0]
+Stage (120,): 1 instrs, starts at program_length=121
+  fast_align returned: [0]
+Stage (121,): 1 instrs, starts at program_length=122
+  fast_align returned: [0]
+Stage (122,): 1 instrs, starts at program_length=123
+  fast_align returned: [0]
+Stage (123,): 1 instrs, starts at program_length=124
+  fast_align returned: [0]
+Stage (124,): 1 instrs, starts at program_length=125
+  fast_align returned: [0]
+Stage (125,): 1 instrs, starts at program_length=126
+  fast_align returned: [0]
+Stage (126,): 1 instrs, starts at program_length=127
+  fast_align returned: [0]
+Stage (127,): 1 instrs, starts at program_length=128
+  fast_align returned: [0]
+Stage (128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191): 63 instrs, starts at program_length=129
+  fast_align returned: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+pre-blend-relax alignment: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 88, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129]
+lanes: [448, 192, 464, 216, 72, 128, 80, 144, 488, 224, 496, 248, 96, 160, 120, 176, 449, 193, 465, 217, 73, 129, 81, 145, 489, 225, 497, 249, 97, 161, 121, 177, 450, 194, 466, 218, 74, 130, 82, 146, 490, 226, 498, 250, 98, 162, 122, 178, 451, 195, 467, 219, 75, 131, 83, 147, 491, 227, 499, 251, 99, 163, 123, 179, 452, 196, 468, 220, 76, 132, 84, 148, 492, 228, 500, 252, 100, 164, 124, 180, 453, 197, 469, 221, 77, 133, 85, 149, 493, 229, 501, 253, 101, 165, 125, 181, 454, 198, 470, 222, 78, 134, 86, 150, 494, 230, 502, 254, 102, 166, 126, 182, 455, 199, 471, 223, 79, 135, 87, 151, 495, 231, 503, 255, 103, 167, 127, 183, 448, 192, 464, 216, 72, 128, 80, 144, 488, 224, 496, 248, 96, 160, 120, 148, 450, 194, 466, 218, 74, 130, 82, 146, 490, 226, 498, 250, 98, 162, 122, 178, 452, 196, 468, 220, 76, 132, 84, 149, 492, 228, 500, 252, 100, 164, 124, 180, 454, 198, 470, 222, 78, 134, 86, 150, 494, 230, 502, 254, 102, 166, 126, 182]
+alignment: [100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 100, 100, 100, 100, 100, 100, 100, 71, 100, 100, 100, 100, 100, 100, 100, 100, 16, 16, 16, 16, 16, 16, 16, 87, 16, 16, 16, 16, 16, 16, 16, 16, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 88, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129, 129]
+
+Vectorized code:
+  __t0 = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, arg20:0, 0, arg52:0, 0, arg84:0, 0, arg116:0, 0, arg22:0, 0, arg54:0, 0, arg86:0, 0, arg118:0, 0, 0, 0, 0, 0, 0, 0, 0, 0, arg28:0, 0, arg60:0, 0, arg92:0, 0, arg124:0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, arg30:0, 0, arg62:0, 0, arg94:0, 0, arg126:0, 0, arg21:0, 0, arg53:0, 0, arg85:0, 0, arg117:0, 0, 0, 0, 0, 0, 0, 0, 0, 0, arg23:0, 0, arg55:0, 0, 0, 0, arg119:0, 0, 0, 0, 0, 0, 0, 0, 0, 0, arg29:0, 0, arg61:0, 0, arg93:0, 0, arg125:0, 0, 0, 0, 0, 0, 0, 0, 0, 0, arg31:0, 0, arg63:0, 0, arg95:0, 0, arg127:0, 0, 0, 0, 0, 0, 0, 0, 0, 0, arg17:0, 0, arg49:0, 0, arg81:0, 0, arg113:0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, arg19:0, 0, arg51:0, 0, arg83:0, 0, arg115:0, 0, arg25:0, 0, arg57:0, 0, arg89:0, 0, arg121:0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, arg27:0, 0, arg59:0, 0, arg91:0, 0, arg123:0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, arg16:0, 0, arg48:0, 0, arg80:0, 0, arg112:0, 0, 0, 0, 0, 0, 0, 0, 0, 0, arg18:0, 0, arg50:0, 0, arg82:0, 0, arg114:0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, arg24:0, 0, arg56:0, 0, arg88:0, 0, arg120:0, 0, arg26:0, 0, arg58:0, 0, arg90:0, 0, arg122:0]
+  __v16 = load(__t0)
+  __s0 = __v16 >> 503
+  __s1 = __v16 >> 475
+  __t1 = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, arg71:0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  __v71 = load(__t1)
+  __s2 = __v71 >> 1
+  __t2 = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, arg87:0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  __v87 = load(__t2)
+  __v88 = __s2 + __v87
+  __t3 = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, arg4:0, 0, arg36:0, 0, arg68:0, 0, arg100:0, 0, arg6:0, 0, arg38:0, 0, arg70:0, 0, arg102:0, 0, 0, 0, 0, 0, 0, 0, 0, 0, arg12:0, 0, arg44:0, 0, arg76:0, 0, arg108:0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, arg14:0, 0, arg46:0, 0, arg78:0, 0, arg110:0, 0, arg5:0, 0, arg37:0, 0, arg69:0, 0, arg101:0, 0, 0, 0, 0, 0, 0, 0, 0, 0, arg7:0, 0, arg39:0, 0, 0, 0, arg103:0, 0, 0, 0, 0, 0, 0, 0, 0, 0, arg13:0, 0, arg45:0, 0, arg77:0, 0, arg109:0, 0, 0, 0, 0, 0, 0, 0, 0, 0, arg15:0, 0, arg47:0, 0, arg79:0, 0, arg111:0, 0, 0, 0, 0, 0, 0, 0, 0, 0, arg1:0, 0, arg33:0, 0, arg65:0, 0, arg97:0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, arg3:0, 0, arg35:0, 0, arg67:0, 0, arg99:0, 0, arg9:0, 0, arg41:0, 0, arg73:0, 0, arg105:0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, arg11:0, 0, arg43:0, 0, arg75:0, 0, arg107:0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, arg0:0, 0, arg32:0, 0, arg64:0, 0, arg96:0, 0, 0, 0, 0, 0, 0, 0, 0, 0, arg2:0, 0, arg34:0, 0, arg66:0, 0, arg98:0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, arg8:0, 0, arg40:0, 0, arg72:0, 0, arg104:0, 0, arg10:0, 0, arg42:0, 0, arg74:0, 0, arg106:0, 0]
+  __v100 = load(__t3)
+  __s3 = __v100 >> 476
+  __t4 = blend(__v100@000000000000000000000000000000000000000000000000000000000000000000000000101010101010101000000000101010100000000000000000101010101010101000000000101000100000000010101010000000000010101000000000101010100000000000000000101010101010101000000000000000001010101000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010101010000000001010101000000000000000001010101010101010, __s3@000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000)
+  __t5 = blend(__s0@000000000000000000000000000000000000000000000000000000000000000000000000101010101010101000000000101010100000000000000000101010101010101000000000101000100000000010101010000000000010101000000000101010100000000000000000101010101010101000000000000000001010101000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010101010000000001010101000000000000000001010101010101010, __s1@000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000)
+  __v129 = __t4 + __t5
+
+Costs: {'rotations': 4, 'blends': 2, 'ct_ct_muls': 0, 'pt_ct_muls': 4, 'adds': 4, 'loads': 4, 'total_instructions': 16}
+Written to result.txt

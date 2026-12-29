@@ -107,6 +107,8 @@
 #include "lib/Transforms/BooleanVectorizer/BooleanVectorizer.h"
 #include "lib/Transforms/CompareToSignRewrite/CompareToSignRewrite.h"
 #include "lib/Transforms/ConvertIfToSelect/ConvertIfToSelect.h"
+#include "lib/Transforms/CoyoteVectorizer/CoyoteVectorizer.h"
+#include "lib/Transforms/RecursiveCallVectorization/RecursiveCallVectorization.h"
 #include "lib/Transforms/ConvertSecretExtractToStaticExtract/ConvertSecretExtractToStaticExtract.h"
 #include "lib/Transforms/ConvertSecretForToStaticFor/ConvertSecretForToStaticFor.h"
 #include "lib/Transforms/ConvertSecretInsertToStaticInsert/ConvertSecretInsertToStaticInsert.h"
@@ -467,6 +469,8 @@ void registerAllHEIRPasses() {
   registerAnnotateMulDepthPasses();
   registerApplyFoldersPasses();
   registerBooleanVectorizerPasses();
+  registerCoyoteVectorizerPasses();
+  registerRecursiveCallVectorizationPasses();
   registerFoldPlaintextMasksPasses();
   registerForwardInsertSliceToExtractSlicePasses();
   registerForwardInsertToExtractPasses();

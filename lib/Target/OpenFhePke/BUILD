@@ -20,6 +20,7 @@ cc_library(
         ":OpenFhePkeDebugEmitter",
         ":OpenFhePkeDebugHeaderEmitter",
         ":OpenFhePkeEmitter",
+        ":OpenFhePkeHarnessEmitter",
         ":OpenFhePkeHeaderEmitter",
         ":OpenFhePkePybindEmitter",
         ":OpenFheUtils",
@@ -91,6 +92,18 @@ cc_library(
         "@llvm-project//mlir:SCFDialect",
         "@llvm-project//mlir:Support",
         "@llvm-project//mlir:TensorDialect",
+    ],
+)
+
+cc_library(
+    name = "OpenFhePkeHarnessEmitter",
+    srcs = ["OpenFhePkeHarnessEmitter.cpp"],
+    hdrs = ["OpenFhePkeHarnessEmitter.h"],
+    deps = [
+        "@llvm-project//llvm:Support",
+        "@llvm-project//mlir:FuncDialect",
+        "@llvm-project//mlir:IR",
+        "@llvm-project//mlir:Support",
     ],
 )
 

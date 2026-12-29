@@ -1691,13 +1691,18 @@ LogicalResult OpenFhePkeEmitter::printOperation(tensor::SplatOp op) {
 
 LogicalResult OpenFhePkeEmitter::printOperation(tensor::FromElementsOp op) {
   // std::vector<CiphertextType> result = {input[0], ..., input[n]};
+  //
+  // Accept rank-1 tensors and rank-2 tensors whose outer dimension is 1
+  // (the ct-semantic form of a scalar-shaped input, e.g. tensor<1x256xT>),
+  // since the C++ representation is a flat std::vector<T> either way and
+  // the operand order in MLIR is already row-major.
+  // TODO(#1703): Support general higher-rank tensors.
   auto result = op.getResult();
-  // Only rank-0 and rank-1 tensor construction is currently supported.
-  // TODO(#1703): Support higher-rank tensors.
-  if (result.getType().getRank() > 1) {
+  auto resultType = cast<RankedTensorType>(result.getType());
+  int64_t rank = resultType.getRank();
+  if (rank != 1 && !(rank == 2 && resultType.getDimSize(0) == 1)) {
     return op.emitOpError()
-           << "expected a rank-0 or rank-1 tensor, but got rank "
-           << result.getType().getRank();
+           << "expected a rank-0 or rank-1 tensor, but got rank " << rank;
   }
   os << "const ";
   if (failed(emitTypedAssignPrefix(result, op->getLoc()))) {
