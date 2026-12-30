@@ -1,0 +1,28 @@
+load("@heir//lib/Transforms:transforms.bzl", "add_heir_transforms")
+load("@rules_cc//cc:cc_library.bzl", "cc_library")
+
+package(
+    default_applicable_licenses = ["@heir//:license"],
+    default_visibility = ["//visibility:public"],
+)
+
+cc_library(
+    name = "{{ pass_name }}",
+    srcs = ["{{ pass_name }}.cpp"],
+    hdrs = ["{{ pass_name }}.h"],
+    deps = [
+        ":pass_inc_gen",
+        "@heir//lib/Utils:ConversionUtils",
+        "@heir//lib/Dialect/{{ source_dialect_name }}/IR:Dialect",
+        "@heir//lib/Dialect/{{ target_dialect_name }}/IR:Dialect",
+        "@llvm-project//mlir:IR",
+        "@llvm-project//mlir:Pass",
+        "@llvm-project//mlir:Transforms",
+    ],
+)
+
+add_heir_transforms(
+    header_filename = "{{ pass_name }}.h.inc",
+    pass_name = "{{ pass_name }}",
+    td_file = "{{ pass_name }}.td",
+)

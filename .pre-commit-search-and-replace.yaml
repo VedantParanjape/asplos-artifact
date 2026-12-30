@@ -1,0 +1,38 @@
+# Force all C++ mlir include paths to be prefixed with "mlir/include/mlir",
+# instead of just "mlir/", as the latter is incompatible with Google's internal
+# filesystem.
+- search: '/^#include "mlir\/(?!include\/mlir\/)/'
+  replacement: '#include "mlir/include/mlir/'
+# Same for llvm paths.
+- search: '/^#include "llvm\/(?!include\/llvm\/)/'
+  replacement: '#include "llvm/include/llvm/'
+# Ensure that all C++ mlir include paths include a "// from @llvm-project"
+# comment import into Google's internal filesystem.
+- search: '/^#include ("mlir\/.*")$/'
+  replacement: '#include \1 // from @llvm-project'
+# Same for llvm paths.
+- search: '/^#include ("llvm\/.*")$/'
+  replacement: '#include \1 // from @llvm-project'
+
+# consistent include guards
+# Cf. https://github.com/google/heir/issues/843
+# Note the trailing underscore which helps avoid matching other #defines that
+# might start with HEIR_
+- search: '/^#ifndef HEIR_(.*)_$/'
+  replacement: '#ifndef \1_'
+- search: '/^#ifndef THIRD_PARTY_HEIR_(.*)_$/'
+  replacement: '#ifndef \1_'
+- search: '/^#define HEIR_(.*)_$/'
+  replacement: '#define \1_'
+- search: '/^#define THIRD_PARTY_HEIR_(.*)_$/'
+  replacement: '#define \1_'
+- search: '/^#endif *\/\/ HEIR_(.*)_$/'
+  replacement: '#endif  // \1_'
+- search: '/^#endif *\/\/ THIRD_PARTY_HEIR_(.*)_$/'
+  replacement: '#endif  // \1_'
+
+# Don't use CHECK-LABEL because google internal testing shards test files
+# across CHECK-LABEL lines, resulting in errors when variable capture and use
+# crosses a CHECK-LABEL.
+- search: '// CHECK-LABEL:'
+  replacement: '// CHECK:'

@@ -1,0 +1,116 @@
+\documentclass[sigconf,screen,balance=false]{acmart}
+
+\newcommand{\asplossubmissionnumber}{399}
+
+\usepackage[normalem]{ulem}
+
+\input{packages}
+\input{macros}
+
+\title{Coyote: A Compiler for Vectorizing Encrypted Arithmetic Circuits}
+
+\author{Raghav Malik}
+\affiliation{
+    \department{School of Electrical and Computer Engineering}
+    \institution{Purdue University}
+    \city{West Lafayette}
+    \state{IN}
+    \country{USA}}
+\email{malik22@purdue.edu}
+
+\author{Kabir Sheth}
+\affiliation{
+    \department{School of Electrical and Computer Engineering}
+    \institution{Purdue University}
+    \city{West Lafayette}
+    \state{IN}
+    \country{USA}}
+\email{kdsheth@purdue.edu}
+
+\author{Milind Kulkarni}
+\affiliation{
+    \department{School of Electrical and Computer Engineering}
+    \institution{Purdue University}
+    \city{West Lafayette}
+    \state{IN}
+    \country{USA}}
+\email{milind@purdue.edu}
+%%% The following is specific to ASPLOS '23 and the paper
+%%% 'Coyote: A Compiler for Vectorizing Encrypted Arithmetic Circuits'
+%%% by Raghav Malik, Kabir Sheth, and Milind Kulkarni.
+%%%
+\setcopyright{rightsretained}
+\acmPrice{}
+\acmDOI{10.1145/3582016.3582057}
+\acmYear{2023}
+\copyrightyear{2023}
+\acmSubmissionID{asplosc23main-p399-p}
+\acmISBN{978-1-4503-9918-0/23/03}
+\acmConference[ASPLOS '23]{Proceedings of the 28th ACM International Conference on Architectural Support for Programming Languages and Operating Systems, Volume 3}{March 25--29, 2023}{Vancouver, BC, Canada}
+\acmBooktitle{Proceedings of the 28th ACM International Conference on Architectural Support for Programming Languages and Operating Systems, Volume 3 (ASPLOS '23), March 25--29, 2023, Vancouver, BC, Canada}
+\received{2022-10-20}
+\received[accepted]{2023-01-19}
+\begin{document}
+\input{abstract}
+
+\begin{CCSXML}
+    <ccs2012>
+       <concept>
+           <concept_id>10002978.10002979</concept_id>
+           <concept_desc>Security and privacy~Cryptography</concept_desc>
+           <concept_significance>500</concept_significance>
+           </concept>
+       <concept>
+           <concept_id>10011007.10011006.10011041</concept_id>
+           <concept_desc>Software and its engineering~Compilers</concept_desc>
+           <concept_significance>500</concept_significance>
+           </concept>
+       <concept>
+           <concept_id>10011007.10011006.10011050.10011017</concept_id>
+           <concept_desc>Software and its engineering~Domain specific languages</concept_desc>
+           <concept_significance>500</concept_significance>
+           </concept>
+       <concept>
+           <concept_id>10002978.10003022</concept_id>
+           <concept_desc>Security and privacy~Software and application security</concept_desc>
+           <concept_significance>300</concept_significance>
+           </concept>
+     </ccs2012>
+\end{CCSXML}
+    
+\ccsdesc[500]{Security and privacy~Cryptography}
+\ccsdesc[500]{Software and its engineering~Compilers}
+\ccsdesc[500]{Software and its engineering~Domain specific languages}
+\ccsdesc[300]{Security and privacy~Software and application security}
+
+\keywords{Homomorphic Encryption, Arithmetic Circuits, Vectorization}
+
+\maketitle
+
+\input{introduction}
+\input{background}
+\input{overview}
+\input{design}
+\input{implementation}
+\input{evaluation}
+\input{related-work}
+\input{conclusion}
+\section*{Data Availability Statement}
+This paper has an artifact available, which contains everything necessary to replicate the results in Section~\ref{sec:eval}, including scripts that automate the process of compiling, running, and collecting data from the benchmarks~\cite{CoyoteArtifact}.
+\section*{Acknowledgements}
+The authors appreciate the feedback from anonymous reviewers from PLDI 2022, OOPSLA 2022 and ASPLOS 2023 that have improved the paper.
+This work was  partially supported by NSF grants CCF-1908504 and CCF-1919197, as well as Cisco.
+% \pagebreak
+\appendix
+\input{artifact}
+% \pagebreak
+% \clearpage
+% \onecolumn
+% \begin{multicols}{2}
+    % \balance
+\bibliographystyle{ACM-Reference-Format}
+% \bibliography{papers}
+\input{manual_bib}
+
+% \end{multicols}
+\end{document}
