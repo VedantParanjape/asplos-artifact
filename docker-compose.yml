@@ -1,0 +1,10 @@
+services:
+  biscotti:
+    build:
+      context: .
+    image: biscotti-artifact:june
+    platform: linux/amd64
+    # Keep the container interactive for running the evaluation / heir-opt.
+    stdin_open: true
+    tty: true
+    command: /bin/bash
